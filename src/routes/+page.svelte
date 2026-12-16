@@ -166,7 +166,7 @@
       <div class="section-heading"><span class="section-index">06 //</span><h2>CODING <span>PROFILES</span></h2><span class="heading-rule"></span><span class="section-tag">PLAYER.STATS</span></div>
       <div class="coding-grid">
         <a class="coding-card" href="https://leetcode.com/u/ayushverma9408/" target="_blank" rel="noreferrer"><div class="coding-icon">LC</div><div><span class="coding-label">PROBLEM SOLVING</span><h3>LeetCode</h3><p>Practice · Patterns · Consistency</p></div><ExternalLink size={17}/></a>
-        <a class="coding-card" href="https://codeforces.com/profile/ayushverma9408" target="_blank" rel="noreferrer"><div class="coding-icon cf">CF</div><div><span class="coding-label">CONTEST ARENA</span><h3>Codeforces</h3><p>Algorithms · Contests · C++</p></div><ExternalLink size={17}/></a>
+        <a class="coding-card" href="https://codeforces.com/profile/mereko_kya_matlab_bhai" target="_blank" rel="noreferrer"><div class="coding-icon cf">CF</div><div><span class="coding-label">CONTEST ARENA</span><h3>Codeforces</h3><p>Algorithms · Contests · C++</p></div><ExternalLink size={17}/></a>
         <a class="coding-card" href="https://www.codechef.com/users/ayushverma9408" target="_blank" rel="noreferrer"><div class="coding-icon cc">CC</div><div><span class="coding-label">COMPETITIVE CODING</span><h3>CodeChef</h3><p>Problem solving · Contests</p></div><ExternalLink size={17}/></a>
       </div>
     </section>
