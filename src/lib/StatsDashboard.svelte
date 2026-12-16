@@ -3,7 +3,7 @@
   import { Activity, ArrowDownRight, ArrowUpRight, ExternalLink, GitBranch, Github, RefreshCw, Star, Trophy, Users, Code2, Target } from 'lucide-svelte';
 
   const GITHUB_USER = 'ayushverma9408';
-  const CODEFORCES_HANDLE = 'ayushverma9408';
+  const CODEFORCES_HANDLE = 'mereko_kya_matlab_bhai';
   const LEETCODE_USER = 'ayushverma9408';
   const CACHE_TTL = 30 * 60 * 1000;
 
@@ -108,7 +108,7 @@
 
   async function loadCodeforces(force = false) {
     codeforcesState = 'loading';
-    const cached = !force ? readCache<CodeforcesStats>('ayush-os:codeforces') : null;
+    const cached = !force ? readCache<CodeforcesStats>('ayush-os:codeforces:mereko_kya_matlab_bhai') : null;
     if (cached) {
       codeforces = cached;
       codeforcesState = 'ready';
@@ -137,7 +137,7 @@
         recentRatings: history.result.slice(-10).map((contest) => contest.newRating)
       };
       codeforces = result;
-      writeCache('ayush-os:codeforces', result);
+      writeCache('ayush-os:codeforces:mereko_kya_matlab_bhai', result);
       codeforcesState = 'ready';
     } catch {
       codeforcesState = 'error';
@@ -251,11 +251,11 @@
     </article>
 
     <article class="platform-card cf-card">
-      <div class="platform-top"><div class="platform-brand"><span class="platform-monogram cf">CF</span><div><small>CONTEST ARENA</small><h3>Codeforces</h3></div></div><a href="https://codeforces.com/profile/ayushverma9408" target="_blank" rel="noreferrer" aria-label="Open Codeforces profile"><ExternalLink size={15}/></a></div>
+      <div class="platform-top"><div class="platform-brand"><span class="platform-monogram cf">CF</span><div><small>CONTEST ARENA</small><h3>Codeforces</h3></div></div><a href="https://codeforces.com/profile/mereko_kya_matlab_bhai" target="_blank" rel="noreferrer" aria-label="Open Codeforces profile"><ExternalLink size={15}/></a></div>
       {#if codeforcesState === 'loading'}
         <div class="loading-state"><span class="loader"></span> FETCHING PROFILE</div>
       {:else if codeforcesState === 'error'}
-        <div class="error-state">Stats temporarily unavailable. <a href="https://codeforces.com/profile/ayushverma9408" target="_blank" rel="noreferrer">Open profile <ArrowUpRight size={12}/></a></div>
+        <div class="error-state">Stats temporarily unavailable. <a href="https://codeforces.com/profile/mereko_kya_matlab_bhai" target="_blank" rel="noreferrer">Open profile <ArrowUpRight size={12}/></a></div>
       {:else if codeforces}
         <div class="rating-row"><div class="main-metric"><strong>{codeforces.rating || '—'}</strong><span>CURRENT RATING</span></div><div class="rank-pill">{codeforces.rank}</div></div>
         <div class="cf-chart" aria-label="Last ten contest ratings">
